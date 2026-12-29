@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#5c0d1e">
+<title>PathoLab: descargar e iniciar sesión</title>
+<meta name="description" content="PathoLab para clínicas veterinarias. Descárguelo para Windows y Android, o entre desde iPhone, iPad, Mac o cualquier navegador.">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<style>
+@font-face{font-family:Titulo;font-weight:700;src:url(letra-700.woff2) format("woff2")}
+@font-face{font-family:Texto;font-weight:400;src:url(letra-400.woff2) format("woff2")}
+@font-face{font-family:Texto;font-weight:600;src:url(letra-600.woff2) format("woff2")}
+:root{--fondo:#fff;--tinta:#20161a;--suave:#5f5257;--raya:#e2d9db;--acento:#6d1023;--resp:system-ui,sans-serif;--pt:700;--lt:-.028em;--rb:10px}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:17px/1.55 Texto,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;color-scheme:light}
+.an{max-width:1240px;margin:0 auto;padding-left:max(20px,4vw,env(safe-area-inset-left));padding-right:max(20px,4vw,env(safe-area-inset-right));width:100%}
+h1,h2{font-family:Titulo,var(--resp);font-weight:var(--pt);letter-spacing:var(--lt);text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,5vw,66px);line-height:1.04}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.1}
+a{color:var(--acento)}img{display:block;max-width:100%;height:auto}
+header .an{display:flex;align-items:center;gap:12px;min-height:84px}
+header .logo{width:44px;height:44px;border-radius:50%;background:#fff;padding:4px}header b{font-size:21px;font-weight:600;margin-right:auto}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border-radius:var(--rb);font-weight:600;text-decoration:none;border:1.5px solid currentColor;text-align:center}
+.bt.lleno{background:var(--acento);border-color:var(--acento);color:#fff}.bt.lleno:hover{filter:brightness(1.15)}
+.port .bt:not(.lleno){color:#fff;border-color:#fff9}.port .bt:not(.lleno):hover{background:#ffffff1f}
+a:focus-visible,summary:focus-visible{outline:3px solid #3f9fc4;outline-offset:3px}
+.bts{display:flex;flex-wrap:wrap;gap:12px}
+.txt p{font-size:19px;max-width:31em;margin:20px 0 28px}.txt .nota{font-size:16px;margin:16px 0 0;opacity:.85}
+.banda{padding:clamp(56px,8vw,112px) 0}
+.guia{font-size:19px;color:var(--suave);max-width:36em;margin:16px 0 0}
+.pant{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--raya)}
+.dos{display:grid;gap:36px;align-items:center}
+dl{margin:32px 0 0}dl div{padding:14px 0;border-top:1px solid var(--raya)}dt{font-weight:600}dd{margin:0;color:var(--suave)}
+.fila{display:grid;gap:14px 32px;padding:28px 0;border-top:1px solid var(--raya)}
+.fila h3{margin:0;font-size:21px;font-weight:600}.fila p{margin:4px 0 0;color:var(--suave)}.fila .bt{width:100%;align-self:start}
+small{display:block;font-size:14px;color:var(--suave);margin-top:6px}
+summary{cursor:pointer;font-weight:600;padding:10px 0;margin-top:4px}ol{margin:0;padding-left:22px}li{margin:6px 0}
+.lista{margin-top:32px}
+footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom));font-size:15px}
+footer .an{display:flex;flex-wrap:wrap;gap:8px 28px}footer a{color:inherit}footer .cred{font-size:14px;opacity:.75;flex-basis:100%}
+@media(max-width:599px){header .bt{padding:10px 16px}.txt .bt{flex:1 1 auto}}
+@media(min-width:760px){.fila{grid-template-columns:1fr 280px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.port{background:linear-gradient(#5c0d1e 0 calc(100% - 150px),#fff 0);color:#fff}
+.port .an.c{display:grid;gap:28px 56px;align-items:end;padding-top:34px}
+.port .txt{max-width:none}.port .lleno{background:#fff;border-color:#fff;color:#5c0d1e}
+.port .txt p{margin-bottom:24px}
+.eqs{position:relative;margin-top:36px;padding-right:8%}
+.eqs .pant{border:0;box-shadow:0 24px 60px #2006}
+.eqs .cel{position:absolute;right:0;bottom:-34px;width:22%;border:7px solid #15181a;border-radius:30px;overflow:hidden;box-shadow:0 18px 44px #2007}
+.foto{margin:0}.foto img{width:100%;border-radius:12px;aspect-ratio:1.35;object-fit:cover;object-position:35% 0}
+footer{background:#5c0d1e;color:#fbeef0}.eq{background:#f7f3f4}
+@media(min-width:940px){.port .an.c>.txt{display:grid;grid-template-columns:1.1fr 1fr;gap:0 64px}.port .txt h1{grid-row:1/4}.port .txt p:first-of-type{margin-top:8px}.dos{grid-template-columns:1.1fr 1fr;gap:64px}}
+@media(max-width:760px){.port{background:linear-gradient(#5c0d1e 0 calc(100% - 80px),#fff 0)}.eqs .cel{width:30%;border-width:4px;border-radius:16px}.eqs{padding-right:4%}}
+</style>
+</head>
+<body>
+<div class="port"><header><div class="an"><img class="logo" src="icono-192.png" alt="" width="44" height="44"><b>PathoLab</b><a class="bt" href="app/">Iniciar sesión</a></div></header><div class="an c"><div class="txt"><h1>La clínica veterinaria completa, en su PC y en su teléfono</h1><p>Expedientes, agenda, recetas, vacunas, inventario y caja. Lo que guarda en la PC lo ve en el teléfono, y sigue funcionando sin internet.</p>
+<div class="bts"><a class="bt lleno" id="principal" href="app/">Iniciar sesión</a><a class="bt" id="segundo" href="#equipos">Descargar</a></div>
+<p class="nota" id="nota">¿Clínica nueva? Puede probarlo 14 días gratis, sin tarjeta.</p></div><div class="eqs"><figure class="pant"><img src="ficha.png" alt="Expediente de un paciente de ejemplo en la computadora" width="1600" height="1000"></figure><div class="cel"><img src="celular.png" alt="La misma ficha en el teléfono" width="640" height="1385"></div></div></div></div><main><section class="banda"><div class="an dos"><figure class="foto"><img src="consulta.jpg" alt="Una veterinaria con estetoscopio examina a un gato" width="1536" height="864"></figure><div><h2>Hecho para la consulta veterinaria</h2><dl><div><dt>Consulta</dt><dd>Signos vitales comparados con los valores normales de la especie.</dd></div><div><dt>Medicamentos</dt><dd>Vademécum y calculadora de dosis para pequeñas y grandes especies.</dd></div><div><dt>Hospital y cirugía</dt><dd>Internados, fluidos, tratamientos y consentimientos.</dd></div><div><dt>Vacunas</dt><dd>Carnet en línea para el dueño y recordatorio de la próxima dosis.</dd></div></dl></div></div></section><section class="banda eq" id="equipos"><div class="an"><h2>Elija su equipo</h2><p class="guia">Use el mismo correo y contraseña en todos.</p><div class="lista">
+<div class="fila" id="windows"><div><h3>Windows</h3><p>Programa para la computadora de la clínica.</p>
+    <details><summary>Cómo se instala</summary><ol><li>Abra el archivo que se descargó.</li><li>Si Windows muestra un aviso azul, toque <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Sale porque el programa no está en la tienda de Microsoft.</li><li>Abra PathoLab y entre con su correo.</li></ol></details></div>
+    <div><a class="bt lleno" id="bajar-exe" href="https://github.com/willia77-ops/patholab-actualizaciones/releases/latest">Descargar para Windows</a><small id="dato-exe"></small></div></div>
+  <div class="fila" id="android"><div><h3>Android</h3><p>Para teléfonos y tabletas.</p>
+    <details><summary>Cómo se instala</summary><ol><li>Descargue el archivo desde el teléfono y ábralo.</li><li>Si Android lo pide, permita instalar aplicaciones de esta fuente.</li><li>Toque <b>Instalar</b>. Si ya tenía PathoLab, no la borre: se instala encima.</li></ol></details></div>
+    <div><a class="bt lleno" id="bajar-apk" href="https://github.com/willia77-ops/patholab-actualizaciones/releases/latest">Descargar para Android</a><small id="dato-apk"></small></div></div>
+  <div class="fila" id="apple"><div><h3>iPhone, iPad y Mac</h3><p>No se descarga nada. Se abre en Safari y se agrega con su ícono a la pantalla de inicio o al Dock. Al abrirla le decimos cómo.</p></div>
+    <div><a class="bt lleno" href="app/">Abrir PathoLab</a></div></div>
+  <div class="fila" id="navegador"><div><h3>Cualquier otro equipo</h3><p>Entre desde el navegador con el mismo correo y contraseña. Si el equipo no es suyo, cierre la sesión al terminar.</p></div>
+    <div><a class="bt lleno" href="app/">Iniciar sesión</a></div></div>
+</div></div></section></main><footer><div class="an"><span>PathoLab</span><a href="legal.html">Términos y privacidad</a><span class="cred">Fotos: Consulta: <a href="https://www.flickr.com/photos/brownpau/8395502386" rel="noopener">brownpau</a>. Paciente de ejemplo: <a href="https://www.flickr.com/photos/brian_tomlinson/18081584784" rel="noopener">Brian Tomlinson</a>. Licencia <a href="https://creativecommons.org/licenses/by/2.0/deed.es" rel="noopener">CC BY 2.0</a>, recortadas y con el color ajustado. Los datos de las pantallas son de ejemplo.</span></div></footer>
+<script src="pagina.js" defer></script>
+</body>
+</html>
