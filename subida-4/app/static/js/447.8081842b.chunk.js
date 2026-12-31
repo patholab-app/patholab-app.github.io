@@ -1,0 +1,1 @@
+(self.webpackChunkamfidezarpa_patholab=self.webpackChunkamfidezarpa_patholab||[]).push([[447],{5352(){},5365(){},8196(){},1671(){},6959(){},195(){}}]);
