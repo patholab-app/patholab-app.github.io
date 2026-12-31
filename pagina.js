@@ -31,3 +31,37 @@
       principal();
     }).catch(function () { /* sin respuesta: los botones llevan a la página de la última versión */ });
 })();
+// Movimiento: los animales reaccionan al tocarlos y la demostración corre una vez al llegar a ella.
+(function () {
+  var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var n = 0;
+  function alVer(el, f) {
+    if (!('IntersectionObserver' in window)) return;
+    var o = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { o.disconnect(); f(); } }, { threshold: 0.45 });
+    o.observe(el);
+  }
+  if (!quieto) {
+    [].forEach.call(document.querySelectorAll('.anim img'), function (i) {
+      var normal = i.getAttribute('src'); var t = 0;
+      function gesto() {
+        if (t) return;
+        i.src = normal.replace('.svg', '-toque.svg') + '#' + (++n);
+        t = setTimeout(function () { t = 0; i.src = normal; }, 1650);
+      }
+      i.addEventListener('click', gesto);
+      i.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') gesto(); });
+    });
+    var flor = document.getElementById('flor');
+    if (flor) alVer(flor, function () { flor.src = 'img/anim/flor.svg#' + (++n); });
+  }
+  var demo = document.getElementById('demo'); var boton = document.getElementById('repetir');
+  if (!demo || !boton) return;
+  var movil = demo.parentNode.querySelector('source');
+  function correr() {
+    var v = ++n;
+    movil.srcset = 'img/dosis-demo-m.webp?v=' + v; demo.src = 'img/dosis-demo.webp?v=' + v;
+  }
+  boton.hidden = false;
+  boton.addEventListener('click', correr);
+  if (quieto) boton.textContent = 'Ver cómo se hace'; else alVer(demo, correr);
+})();
