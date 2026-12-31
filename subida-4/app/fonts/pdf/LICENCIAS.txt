@@ -1,4 +1,0 @@
-Tipografías de Google Fonts incluidas para los PDF de PathoLab.
-Todas se distribuyen con licencia libre (SIL Open Font License 1.1 o Apache 2.0),
-que permite usarlas, incrustarlas en documentos y redistribuirlas con la aplicación.
-https://fonts.google.com/  ·  https://openfontlicense.org/
