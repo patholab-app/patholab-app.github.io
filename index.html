@@ -8,6 +8,17 @@
 <meta name="theme-color" content="#5c0d1e">
 <title>PathoLab: descargar e iniciar sesión</title>
 <meta name="description" content="PathoLab para clínicas veterinarias. Descárguelo para Windows y Android, o entre desde iPhone, iPad, Mac o cualquier navegador.">
+<meta property="og:title" content="PathoLab">
+<meta property="og:description" content="La clínica veterinaria completa, en su PC y en su teléfono.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_HN">
+<meta property="og:url" content="https://patholab-app.github.io/">
+<meta property="og:image" content="https://patholab-app.github.io/vista-descarga.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PathoLab, la clínica veterinaria en su PC y en su teléfono">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icono-192.png">
 <link rel="apple-touch-icon" href="icono-180.png">
 <style>
@@ -53,7 +64,7 @@ footer .an{display:flex;flex-wrap:wrap;gap:8px 28px}footer a{color:inherit}foote
 .eqs{position:relative;margin-top:36px;padding-right:8%}
 .eqs .pant{border:0;box-shadow:0 24px 60px #2006}
 .eqs .cel{position:absolute;right:0;bottom:-34px;width:22%;border:7px solid #15181a;border-radius:30px;overflow:hidden;box-shadow:0 18px 44px #2007}
-.foto{margin:0}.foto img{width:100%;border-radius:12px;aspect-ratio:1.35;object-fit:cover;object-position:35% 0}
+.foto{margin:0}.foto img{width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover}
 footer{background:#5c0d1e;color:#fbeef0}.eq{background:#f7f3f4}
 @media(min-width:940px){.port .an.c>.txt{display:grid;grid-template-columns:1.1fr 1fr;gap:0 64px}.port .txt h1{grid-row:1/4}.port .txt p:first-of-type{margin-top:8px}.dos{grid-template-columns:1.1fr 1fr;gap:64px}}
 @media(max-width:760px){.port{background:linear-gradient(#5c0d1e 0 calc(100% - 80px),#fff 0)}.eqs .cel{width:30%;border-width:4px;border-radius:16px}.eqs{padding-right:4%}}
@@ -62,7 +73,7 @@ footer{background:#5c0d1e;color:#fbeef0}.eq{background:#f7f3f4}
 <body>
 <div class="port"><header><div class="an"><img class="logo" src="icono-192.png" alt="" width="44" height="44"><b>PathoLab</b><a class="bt" href="app/">Iniciar sesión</a></div></header><div class="an c"><div class="txt"><h1>La clínica veterinaria completa, en su PC y en su teléfono</h1><p>Expedientes, agenda, recetas, vacunas, inventario y caja. Lo que guarda en la PC lo ve en el teléfono, y sigue funcionando sin internet.</p>
 <div class="bts"><a class="bt lleno" id="principal" href="app/">Iniciar sesión</a><a class="bt" id="segundo" href="#equipos">Descargar</a></div>
-<p class="nota" id="nota">¿Clínica nueva? Puede probarlo 14 días gratis, sin tarjeta.</p></div><div class="eqs"><figure class="pant"><img src="ficha.png" alt="Expediente de un paciente de ejemplo en la computadora" width="1600" height="1000"></figure><div class="cel"><img src="celular.png" alt="La misma ficha en el teléfono" width="640" height="1385"></div></div></div></div><main><section class="banda"><div class="an dos"><figure class="foto"><img src="consulta.jpg" alt="Una veterinaria con estetoscopio examina a un gato" width="1536" height="864"></figure><div><h2>Hecho para la consulta veterinaria</h2><dl><div><dt>Consulta</dt><dd>Signos vitales comparados con los valores normales de la especie.</dd></div><div><dt>Medicamentos</dt><dd>Vademécum y calculadora de dosis para pequeñas y grandes especies.</dd></div><div><dt>Hospital y cirugía</dt><dd>Internados, fluidos, tratamientos y consentimientos.</dd></div><div><dt>Vacunas</dt><dd>Carnet en línea para el dueño y recordatorio de la próxima dosis.</dd></div></dl></div></div></section><section class="banda eq" id="equipos"><div class="an"><h2>Elija su equipo</h2><p class="guia">Use el mismo correo y contraseña en todos.</p><div class="lista">
+<p class="nota" id="nota">¿Clínica nueva? Puede probarlo 14 días gratis, sin tarjeta.</p></div><div class="eqs"><figure class="pant"><img src="ficha.png" alt="Expediente de un paciente de ejemplo en la computadora" width="1600" height="1000"></figure><div class="cel"><img src="celular.png" alt="La misma ficha en el teléfono" width="640" height="1385"></div></div></div></div><main><section class="banda"><div class="an dos"><figure class="foto"><img src="pagina-consulta.jpg" alt="Un perro y un gato en el consultorio veterinario" width="1536" height="864"></figure><div><h2>Hecho para la consulta veterinaria</h2><dl><div><dt>Consulta</dt><dd>Signos vitales comparados con los valores normales de la especie.</dd></div><div><dt>Medicamentos</dt><dd>Vademécum y calculadora de dosis para pequeñas y grandes especies.</dd></div><div><dt>Hospital y cirugía</dt><dd>Internados, fluidos, tratamientos y consentimientos.</dd></div><div><dt>Vacunas</dt><dd>Carnet en línea para el dueño y recordatorio de la próxima dosis.</dd></div></dl></div></div></section><section class="banda eq" id="equipos"><div class="an"><h2>Elija su equipo</h2><p class="guia">Use el mismo correo y contraseña en todos.</p><div class="lista">
 <div class="fila" id="windows"><div><h3>Windows</h3><p>Programa para la computadora de la clínica.</p>
     <details><summary>Cómo se instala</summary><ol><li>Abra el archivo que se descargó.</li><li>Si Windows muestra un aviso azul, toque <b>Más información</b> y luego <b>Ejecutar de todas formas</b>. Sale porque el programa no está en la tienda de Microsoft.</li><li>Abra PathoLab y entre con su correo.</li></ol></details></div>
     <div><a class="bt lleno" id="bajar-exe" href="https://github.com/willia77-ops/patholab-actualizaciones/releases/latest">Descargar para Windows</a><small id="dato-exe"></small></div></div>
@@ -73,7 +84,7 @@ footer{background:#5c0d1e;color:#fbeef0}.eq{background:#f7f3f4}
     <div><a class="bt lleno" href="app/">Abrir PathoLab</a></div></div>
   <div class="fila" id="navegador"><div><h3>Cualquier otro equipo</h3><p>Entre desde el navegador con el mismo correo y contraseña. Si el equipo no es suyo, cierre la sesión al terminar.</p></div>
     <div><a class="bt lleno" href="app/">Iniciar sesión</a></div></div>
-</div></div></section></main><footer><div class="an"><span>PathoLab</span><a href="legal.html">Términos y privacidad</a><span class="cred">Fotos: Consulta: <a href="https://www.flickr.com/photos/brownpau/8395502386" rel="noopener">brownpau</a>. Paciente de ejemplo: <a href="https://www.flickr.com/photos/brian_tomlinson/18081584784" rel="noopener">Brian Tomlinson</a>. Licencia <a href="https://creativecommons.org/licenses/by/2.0/deed.es" rel="noopener">CC BY 2.0</a>, recortadas y con el color ajustado. Los datos de las pantallas son de ejemplo.</span></div></footer>
+</div></div></section></main><footer><div class="an"><span>PathoLab</span><a href="legal.html">Términos y privacidad</a><span class="cred">Foto del paciente de ejemplo: <a href="https://www.flickr.com/photos/brian_tomlinson/18081584784" rel="noopener">Brian Tomlinson</a>. Licencia <a href="https://creativecommons.org/licenses/by/2.0/deed.es" rel="noopener">CC BY 2.0</a>, recortada y con el color ajustado. Los datos de las pantallas son de ejemplo.</span></div></footer>
 <script src="pagina.js" defer></script>
 </body>
 </html>
