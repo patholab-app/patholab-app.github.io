@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "PathoLab",
-  "short_name": "PathoLab",
+  "name": "PathoLab Vet",
+  "short_name": "PathoLab Vet",
   "description": "Gestión para clínicas veterinarias",
   "lang": "es",
   "start_url": "./",
